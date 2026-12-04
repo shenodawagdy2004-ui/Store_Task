@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaStore - متجرك الإلكتروني</title>
+  <!-- استدعاء أيقونات Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- ربط ملف الـ CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. Header & Navigation -->
+  <header>
+    <div class="top-nav">
+      <div class="logo">
+        <i class="fa-solid fa-bag-shopping"></i> NovaStore
+      </div>
+      <nav class="nav-links">
+        <a href="#" class="active">Home</a>
+        <a href="#">About</a>
+        <a href="#">Products</a>
+        <a href="#">Categories</a>
+        <a href="#">Contact</a>
+      </nav>
+      <div class="search-bar">
+        <input type="text" placeholder="Search products...">
+        <button><i class="fa-solid fa-magnifying-glass"></i> Search</button>
+      </div>
+      <div class="header-actions">
+        <div class="cart-icon">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="badge">0</span>
+        </div>
+        <button class="btn-register">Register</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. Hero Slider Banner -->
+  <section class="hero-banner">
+    <div class="hero-text">
+      <h1>Everything You Need<br>in One Place</h1>
+      <p>Discover our latest products with amazing prices and exclusive deals.</p>
+      <a href="#" class="hero-btn">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80" alt="Hero Image">
+    </div>
+  </section>
+
+  <!-- 3. Featured Products -->
+  <section class="section">
+    <div class="section-title">
+      <span>FEATURED PRODUCTS</span>
+      <h2>Our Best Products</h2>
+      <p>Discover our most popular products, handpicked for you.</p>
+    </div>
+
+    <div class="product-grid">
+      <!-- Product 1 -->
+      <div class="product-card">
+        <span class="tag tag-new">New</span>
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=500&q=80" alt="Wireless Headphones">
+        </div>
+        <div class="product-info">
+          <h3>Wireless Headphones</h3>
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <span>(120)</span>
+          </div>
+          <p class="desc">Premium sound quality with deep bass and long battery life.</p>
+          <div class="price-row">
+            <span class="price">$59</span>
+          </div>
+          <button class="btn-add-cart"><i class="fa-solid fa-cart-shopping"></i> Add To Cart</button>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=500&q=80" alt="Smart Watch">
+        </div>
+        <div class="product-info">
+          <h3>Smart Watch</h3>
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <span>(95)</span>
+          </div>
+          <p class="desc">Track your fitness, heart rate and more with style.</p>
+          <div class="price-row">
+            <span class="price">$89</span>
+          </div>
+          <button class="btn-add-cart"><i class="fa-solid fa-cart-shopping"></i> Add To Cart</button>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+        <span class="tag tag-sale">Sale</span>
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=500&q=80" alt="Gaming Mouse">
+        </div>
+        <div class="product-info">
+          <h3>Gaming Mouse</h3>
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <span>(73)</span>
+          </div>
+          <p class="desc">High precision gaming mouse with RGB lighting.</p>
+          <div class="price-row">
+            <span class="price">$39</span>
+            <span class="old-price">$49</span>
+          </div>
+          <button class="btn-add-cart"><i class="fa-solid fa-cart-shopping"></i> Add To Cart</button>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=500&q=80" alt="Travel Backpack">
+        </div>
+        <div class="product-info">
+          <h3>Travel Backpack</h3>
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <span>(82)</span>
+          </div>
+          <p class="desc">Durable and spacious backpack for your daily journey.</p>
+          <div class="price-row">
+            <span class="price">$45</span>
+          </div>
+          <button class="btn-add-cart"><i class="fa-solid fa-cart-shopping"></i> Add To Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Shop By Category -->
+  <section class="section">
+    <div class="section-title">
+      <span>CATEGORIES</span>
+      <h2>Shop By Category</h2>
+      <p>Find exactly what you need from our wide range of categories.</p>
+    </div>
+
+    <div class="category-grid">
+      <!-- Category 1 -->
+      <div class="cat-card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" alt="Electronics">
+        <div class="cat-overlay">
+          <i class="fa-solid fa-laptop cat-icon"></i>
+          <h3>Electronics</h3>
+          <a href="#">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Category 2 -->
+      <div class="cat-card">
+        <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=600&q=80" alt="Fashion">
+        <div class="cat-overlay">
+          <i class="fa-solid fa-shirt cat-icon"></i>
+          <h3>Fashion</h3>
+          <a href="#">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Category 3 -->
+      <div class="cat-card">
+        <img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=600&q=80" alt="Accessories">
+        <div class="cat-overlay">
+          <i class="fa-solid fa-glasses cat-icon"></i>
+          <h3>Accessories</h3>
+          <a href="#">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Category 4 -->
+      <div class="cat-card">
+        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=600&q=80" alt="Home & Living">
+        <div class="cat-overlay">
+          <i class="fa-solid fa-house cat-icon"></i>
+          <h3>Home & Living</h3>
+          <a href="#">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Why Choose Us -->
+  <section class="section features-section">
+    <div class="section-title">
+      <span>WHY CHOOSE US</span>
+      <h2>Why Shop With Us?</h2>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-item">
+        <i class="fa-solid fa-gem"></i>
+        <h3>High Quality Products</h3>
+        <p>We offer only the best quality products for our customers.</p>
+      </div>
+
+      <div class="feature-item">
+        <i class="fa-solid fa-truck-fast"></i>
+        <h3>Fast Delivery</h3>
+        <p>Get your orders delivered quickly and safely to your doorstep.</p>
+      </div>
+
+      <div class="feature-item">
+        <i class="fa-solid fa-shield-halved"></i>
+        <h3>Secure Payment</h3>
+        <p>Your payment information is always 100% safe with us.</p>
+      </div>
+
+      <div class="feature-item">
+        <i class="fa-solid fa-headset"></i>
+        <h3>Customer Support</h3>
+        <p>Our support team is available 24/7 to help you anytime.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Contact Us -->
+  <section class="section">
+    <div class="contact-container">
+      <div class="contact-image">
+        <img src="https://images.unsplash.com/photo-1534536281715-e28d76689b4d?auto=format&fit=crop&w=800&q=80" alt="Contact Us">
+        <div class="contact-quote">WE'D LOVE TO HEAR FROM YOU</div>
+      </div>
+
+      <div class="contact-form">
+        <span style="color: var(--primary); font-size: 0.85rem; font-weight: 700; letter-spacing: 1px;">GET IN TOUCH</span>
+        <h2 style="font-size: 1.8rem; margin: 5px 0 10px 0;">Contact Us</h2>
+        <p style="color: var(--text-light); margin-bottom: 25px; font-size: 0.9rem;">Have a question? We're here to help. Send us a message and we'll get back to you as soon as possible.</p>
+
+        <form>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name</label>
+              <input type="text" placeholder="Enter your name">
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" placeholder="Enter your email">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Phone</label>
+              <input type="text" placeholder="Enter your phone number">
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea placeholder="Write your message here..."></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn-submit"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Newsletter & Footer -->
+  <footer class="footer">
+    <div class="newsletter">
+      <div class="newsletter-text">
+        <i class="fa-regular fa-paper-plane" style="font-size: 1.8rem;"></i>
+        <div>
+          <h3 style="font-size: 1.1rem; font-weight: 600;">Subscribe to Our Newsletter</h3>
+          <p style="font-size: 0.85rem; color: #a1a1aa; margin: 0;">Get the latest updates, new products and special offers.</p>
+        </div>
+      </div>
+      <div class="newsletter-form">
+        <input type="email" placeholder="Enter your email address">
+        <button>Subscribe</button>
+      </div>
+    </div>
+
+    <div class="footer-main">
+      <div class="footer-col brand-col">
+        <div class="logo"><i class="fa-solid fa-bag-shopping"></i> NovaStore</div>
+        <p>Your one-stop shop for everything you need. Quality products, great prices, and excellent customer service.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Products</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Customer Service</h4>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Shipping Policy</a></li>
+          <li><a href="#">Return Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+        <p style="margin-top: 20px; font-size: 0.8rem; color: #71717a;">&copy; 2026 NovaStore. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
